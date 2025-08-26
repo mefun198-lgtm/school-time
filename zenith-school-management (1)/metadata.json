@@ -1,0 +1,5 @@
+{
+  "name": "Zenith School Management",
+  "description": "A comprehensive school management system with role-based dashboards for students, parents, teachers, principals, admins, and owners. It provides features tailored to each role, such as attendance tracking, grade management, timetables, and event notifications.",
+  "requestFramePermissions": []
+}
